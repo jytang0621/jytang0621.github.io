@@ -61,9 +61,6 @@ h2 { font: 29px/1.3 var(--serif); letter-spacing: -.65px; color: #151515; margin
 .recent-list li::marker { color: #999; }
 .recent-name { margin-right: 14px; font-size: 16px; font-weight: 620; text-decoration: none; }
 .recent-name:hover { text-decoration: underline; text-decoration-color: #aaa; }
-.recent-community > a { font-weight: 500; text-decoration-color: #ccc; }
-.recent-community > a:hover { text-decoration-color: var(--ink); }
-.recent-community .recent-links { margin-left: 8px; }
 .recent-links { display: inline-flex; gap: 14px; vertical-align: -2px; }
 .recent-links a { display: inline-flex; align-items: center; gap: 6px; color: #444; font-size: 14px; text-decoration: none; }
 .recent-links a:hover { color: var(--ink); }
@@ -82,6 +79,7 @@ h2 { font: 29px/1.3 var(--serif); letter-spacing: -.65px; color: #151515; margin
 .paper-copy h3 a { text-decoration: none; }
 .paper-copy h3 a:hover { text-decoration: underline; text-decoration-color: #aaa; }
 .authors { color: var(--muted); font-size: 13px; line-height: 1.65; }
+.authors span { white-space: nowrap; }
 .authors b { font-weight: 650; color: #333; }
 .paper-links { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 11px; font-size: 14px; }
 .paper-links a { display: inline-flex; align-items: center; gap: 6px; color: #444; text-decoration: none; }
@@ -89,12 +87,12 @@ h2 { font: 29px/1.3 var(--serif); letter-spacing: -.65px; color: #151515; margin
 .paper-links svg { width: 16px; height: 16px; flex: none; }
 
 .experience-list { display: grid; gap: 21px; }
-.experience-entry { display: grid; grid-template-columns: 40px minmax(0,1fr) auto; align-items: start; gap: 0 18px; }
+.experience-entry { display: grid; grid-template-columns: 20px minmax(0,1fr) auto; align-items: baseline; gap: 0 12px; }
 .experience-entry > div { grid-column: 2; grid-row: 1; }
-.experience-logo { grid-column: 1; grid-row: 1; display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; margin-top: 4px; }
-.experience-logo img { width: 100%; height: 100%; object-fit: contain; }
-.experience-logo .logo-mark { width: 36px; height: 36px; object-fit: cover; object-position: left center; }
-.experience-date { grid-column: 3; grid-row: 1; font-size: 13px; font-variant-numeric: tabular-nums; color: var(--muted); padding-top: 2px; }
+.experience-logo { grid-column: 1; grid-row: 1; align-self: start; display: flex; align-items: center; width: 20px; height: 24px; }
+.experience-logo img { width: 20px; height: 20px; object-fit: contain; }
+.experience-logo .logo-mark { object-fit: cover; object-position: left center; }
+.experience-date { grid-column: 3; grid-row: 1; font-size: 13px; font-variant-numeric: tabular-nums; color: var(--muted); }
 .experience-entry h3 { font-size: 15px; font-weight: 620; line-height: 1.6; }
 .experience-entry p:not(.experience-date) { font-size: 13px; color: #646464; }
 .separator { padding-inline: 4px; color: #aaa; }
@@ -135,7 +133,6 @@ h2 { font: 29px/1.3 var(--serif); letter-spacing: -.65px; color: #151515; margin
   .recent-lead { font-size: 17px; line-height: 1.7; }
   .recent-name { margin-right: 10px; }
   .recent-links { gap: 10px; }
-  .recent-community .recent-links { margin-left: 0; }
   .recent-links a { gap: 5px; font-size: 13px; }
   .section-heading { flex-wrap: wrap; gap: 6px 16px; }
   .section-heading h2 { flex: 0 0 100%; }
@@ -144,8 +141,7 @@ h2 { font: 29px/1.3 var(--serif); letter-spacing: -.65px; color: #151515; margin
   .paper-figure img { height: 96px; }
   .paper-copy h3 { font-size: 16px; }
   .section-link { font-size: 11px; }
-  .experience-entry { grid-template-columns: 36px minmax(0,1fr); gap: 0 14px; }
-  .experience-logo { width: 36px; height: 36px; }
+  .experience-entry { grid-template-columns: 20px minmax(0,1fr); gap: 0 10px; }
   .experience-date { grid-column: 2; grid-row: 2; }
 }
 
